@@ -1,0 +1,62 @@
+:root{--ink:#1b2430;--mute:#5d6875;--line:#e3e6ea;--bg:#fbfaf7;--card:#fff;--acc:#8a1c2c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR",Roboto,sans-serif}
+h1,h2,h3,.brand{font-family:Georgia,"Times New Roman","Noto Serif KR",serif;font-weight:600;line-height:1.25}
+h1{font-size:clamp(2rem,5vw,2.8rem);margin:.2em 0 .4em}
+h2{font-size:1.35rem;margin:2.6rem 0 .8rem;padding-bottom:.35rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.05rem;margin:0 0 .4rem}
+a{color:var(--acc);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.top{border-bottom:1px solid var(--line);background:rgba(251,250,247,.94);position:sticky;top:0;backdrop-filter:blur(6px);z-index:5}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;padding-top:12px;padding-bottom:12px}
+.brand{color:var(--ink);text-decoration:none;font-size:1.15rem}
+.brand span{color:var(--mute);font-size:.9rem;margin-left:.35em;font-family:inherit}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--mute);text-decoration:none;font-size:.95rem;padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:var(--ink);border-color:var(--acc)}
+main{padding-top:36px;padding-bottom:48px}
+.hero{display:flex;gap:36px;align-items:center;justify-content:space-between}
+.photo{width:220px;height:220px;object-fit:cover;border-radius:50%;flex:none;border:1px solid var(--line)}
+.eyebrow{color:var(--acc);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;margin:0}
+.lead{font-size:1.12rem;color:#333d49;max-width:60ch}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.2rem}
+.btn{display:inline-block;padding:8px 16px;border-radius:6px;background:var(--acc);color:#fff;text-decoration:none;font-size:.95rem;border:1px solid var(--acc)}
+.btn.ghost{background:transparent;color:var(--acc)}
+.plain{list-style:none;padding:0;margin:0}
+.plain li{padding:.35rem 0 .35rem 1rem;border-left:2px solid var(--line);margin-bottom:.3rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:1rem}
+.cards article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.cards p{margin:.4rem 0;font-size:.95rem}
+.rep{color:var(--mute);font-size:.85rem!important}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 36px}
+address{font-style:normal}
+.small,.foot{color:var(--mute);font-size:.88rem}
+.foot{border-top:1px solid var(--line);padding-top:18px;padding-bottom:36px}
+.foot p{margin:.2rem 0}
+.jump{font-size:.95rem}
+.yr{display:grid;grid-template-columns:70px 1fr;gap:0 12px;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.yr h3{color:var(--acc);font-size:1.05rem;margin-top:.1rem}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{margin-bottom:.95rem}.pubs li:last-child{margin-bottom:0}
+.t{margin:0;font-weight:600;line-height:1.4}
+.t a{color:var(--ink);text-decoration:none}.t a:hover{color:var(--acc);text-decoration:underline}
+.m{margin:.15rem 0 0;color:var(--mute);font-size:.93rem}
+.m b{color:var(--ink);font-weight:600}
+.tag{display:inline-block;font-size:.72rem;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:4px;color:var(--mute);background:#fff;white-space:nowrap}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.when{color:var(--acc);font-size:.93rem}
+.what{display:block;font-weight:600;line-height:1.45}
+.who{display:block;color:var(--mute);font-size:.92rem}
+@media(max-width:720px){
+  body{font-size:16px}
+  .hero{flex-direction:column-reverse;align-items:flex-start;gap:18px}
+  .photo{width:130px;height:130px}
+  .cards,.two{grid-template-columns:1fr}
+  .yr{grid-template-columns:1fr}
+  .rows li{grid-template-columns:1fr;gap:2px}
+}
+@media print{.top,.links,.skip{display:none}body{background:#fff;font-size:11pt}a{color:inherit;text-decoration:none}}
